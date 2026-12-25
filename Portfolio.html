@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Shweta Todgire, HR Portfolio</title>
 <meta name="claude:search" content="Shweta Todgire’s playful anime-style HR portfolio. Visitors guide a candidate through a hiring quest game, filter skills and click for sparkles. Pastel lavender, pink and sunny yellow.">
-<link href="https://github.com/shweta-todgire/HR-PORTFOLIO/blob/main/Profile.jpg" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#dfe9e4;--card:#fff;--ink:#08211a;--mute:#33493f;--pink:#064a36;--sun:#b5654f;color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#050d0b;--card:#0c1c17;--ink:#ecf5f1;--mute:#a9c2b9;--pink:#6fd3ab;color-scheme:dark}}
@@ -150,8 +150,7 @@ header nav{justify-content:flex-start}
 const $ = id => document.getElementById(id);
 const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-// Profile photo: put your image link here, or upload photo.jpg next to index.html
-const PHOTO_URL = "photo.jpg";
+const PHOTO_URL = "https://raw.githubusercontent.com/shweta-todgire/HR-PORTFOLIO/main/Profile.jpg";
 const picture = new Image();
 picture.onload = () => { $("photo").style.backgroundImage = `url("${PHOTO_URL}")`; $("photo").textContent = ""; };
 picture.src = PHOTO_URL;
