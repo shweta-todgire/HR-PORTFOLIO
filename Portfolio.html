@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shweta Todgire, HR Portfolio</title>
+<meta name="claude:search" content="Shweta Todgire’s playful anime-style HR portfolio. Visitors guide a candidate through a hiring quest game, filter skills and click for sparkles. Pastel lavender, pink and sunny yellow.">
+<link href="https://github.com/shweta-todgire/HR-PORTFOLIO/blob/main/Profile.jpg" rel="stylesheet">
+<style>
+:root{--bg:#dfe9e4;--card:#fff;--ink:#08211a;--mute:#33493f;--pink:#064a36;--sun:#b5654f;color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#050d0b;--card:#0c1c17;--ink:#ecf5f1;--mute:#a9c2b9;--pink:#6fd3ab;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#050d0b;--card:#0c1c17;--ink:#ecf5f1;--mute:#a9c2b9;--pink:#6fd3ab;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:1rem/1.6 system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3,button{font-family:'Cormorant Garamond',Georgia,serif;line-height:1.2}
+main{max-width:50rem;margin:auto;padding:1.5rem 1.25rem}
+header{text-align:center;padding:2rem 0}
+h1{font-size:clamp(2.5rem,9vw,4.5rem)}
+h2{font-size:1.8rem;margin-bottom:1rem}
+section{margin:2.5rem 0}
+.muted{color:var(--mute)}
+#photo{width:11rem;height:11rem;border-radius:50%;border:6px solid var(--sun);background:var(--card) center/cover;margin:0 auto 1rem;display:grid;place-items:center;font:800 3.5rem 'Cormorant Garamond',serif;animation:bob 3s ease-in-out infinite}
+#type{color:var(--pink);font-weight:700;min-height:1.6em}
+.box{background:var(--card);border:3px solid var(--ink);border-radius:1.2rem;box-shadow:6px 6px 0 var(--pink);padding:1.25rem}
+button{cursor:pointer;background:var(--card);color:var(--ink);border:2px solid var(--ink);border-radius:2rem;padding:.3rem 1rem;font-size:1rem}
+button.on,#next{background:var(--sun);color:#08211a}
+button:focus-visible{outline:3px solid var(--pink)}
+.row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+#track{position:relative;height:3.5rem;border-bottom:4px dashed var(--mute);margin-bottom:1rem}
+#hero{position:absolute;bottom:.2rem;left:0;font-size:2rem;transition:left .6s cubic-bezier(.5,1.8,.5,1)}
+#story{min-height:6.5rem;margin-bottom:1rem}
+#chips span{background:var(--card);border:2px solid var(--ink);border-radius:.8rem;padding:.3rem .8rem;transition:transform .2s}
+#chips span:hover{transform:rotate(-4deg) scale(1.1)}
+.fx{position:fixed;pointer-events:none;z-index:9;font-size:1.4rem;color:var(--pink)}
+@keyframes bob{50%{transform:translateY(-10px) rotate(3deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+h1{font-weight:600}
+h2{font-size:2rem;border-bottom:1px solid var(--sun);padding-bottom:.4rem}
+section{margin:3.5rem 0}
+.box{border:1px solid color-mix(in srgb,var(--ink) 15%,transparent);border-radius:.5rem;box-shadow:none;padding:1.5rem}
+#photo{border:2px solid var(--sun);outline:1px solid var(--sun);outline-offset:6px;animation:none}
+button{font-family:system-ui,sans-serif;font-size:.92rem;border:1px solid var(--sun)}
+#track{border-bottom:1px solid var(--sun)}
+#chips span{border:1px solid color-mix(in srgb,var(--ink) 15%,transparent);border-radius:2rem;border-color:var(--sun)}
+#chips span:hover{transform:translateY(-3px)}
+.fx{color:var(--sun)}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:1.25rem;margin-top:1.25rem}
+a{color:var(--pink);overflow-wrap:anywhere}
+#progress{position:fixed;top:env(safe-area-inset-top,0);left:0;height:4px;width:100%;background:var(--sun);transform-origin:left;transform:scaleX(0);z-index:10}
+.bar{display:flex;margin:1rem 0;border-radius:.4rem;overflow:hidden;color:#08211a;font-weight:600;font-size:.9rem}
+.bar span{padding:.6rem;background:#b5654f;width:60%;transition:width 1.2s ease}
+.bar span+span{width:40%;background:#8fc4ae}
+.bar.wait span{width:50%}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 1rem}
+.tags span{border:1px solid var(--sun);border-radius:2rem;padding:.1rem .8rem}
+details{border-top:1px solid color-mix(in srgb,var(--ink) 15%,transparent);padding:.7rem 0}
+summary{cursor:pointer;font-weight:600}
+details[open] summary{color:var(--pink)}
+#story{margin-bottom:1rem}
+#story ul{padding-left:1.2rem;margin:.5rem 0}
+#theme{position:fixed;top:calc(env(safe-area-inset-top,0px) + .75rem);right:.75rem;z-index:11;border-color:var(--sun)}
+header{padding-top:3.5rem}
+.bar,.bar span+span{color:#08211a}
+.bar span:first-child{color:#fff}
+#next,button.on{background:var(--pink);color:var(--bg)}
+h2::before{content:"❖";color:var(--sun);font-size:.6em;margin-right:.6rem;vertical-align:middle}
+header::after{content:"✦  ◇  ❖  ◇  ✦";display:block;white-space:pre;color:var(--sun);text-align:center;letter-spacing:.3em;margin-top:1.5rem;grid-column:1/-1}
+.deco{position:fixed;color:var(--sun);opacity:.3;pointer-events:none;z-index:-1;animation:bob 7s ease-in-out infinite}
+@media(min-width:62rem){
+main{max-width:80rem;padding:2rem 3rem;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2rem;align-items:stretch}
+main>section{margin:0;grid-column:span 3}
+main>header{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr;column-gap:4rem;text-align:left;align-content:center;align-items:center}
+header #photo{grid-row:1/span 4;width:16rem;height:16rem;margin:0}
+header h1,header #type,header h1~.muted,header nav{grid-column:2}
+header nav{justify-content:flex-start}
+#skills{grid-column:1/-1}
+#education,#certs,#languages{grid-column:1/-1}
+#contact{grid-column:1/-1}
+}
+</style>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+<button id="theme" type="button"></button>
+<main>
+<header>
+  <div id="photo" role="img" aria-label="Shweta Todgire">ST</div>
+  <h1>Shweta Todgire</h1>
+  <p id="type"></p>
+  <p class="muted">HR and Operations Executive with a background in computer science.</p>
+  <nav><a href="#experience">Experience</a><a href="#education">Education</a><a href="#certs">Certifications</a><a href="#languages">Languages</a><a href="#contact">Contact</a></nav>
+</header>
+
+<section class="box" id="journey">
+  <h2>The hiring journey</h2>
+  <p class="muted">Example: hiring a teacher</p>
+  <div class="row" id="stages"></div>
+  <div id="story" aria-live="polite"></div>
+  <button id="next" type="button"></button>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="box">
+    <h3>HR &amp; Operations Executive</h3>
+    <p class="muted">Educore Learning Private Limited, September 2026 to present</p>
+    <div class="bar" role="img" aria-label="60% recruitment, 40% HR operations"><span>60% Recruitment</span><span>40% HR ops</span></div>
+    <p><b>Profiles I recruit for</b></p>
+    <p class="tags"><span>Teachers</span><span>IT Professionals</span><span>Relationship Managers</span><span>Academic Coordinators</span><span>Other roles</span></p>
+    <details open><summary>Sourcing talent</summary><p>I find candidates through LinkedIn, Indeed and other recruitment platforms.</p></details>
+    <details><summary>Screening and interviews</summary><p>I screen applications, conduct interviews and shortlist candidates against job requirements.</p></details>
+    <details><summary>Coordination and follow-ups</summary><p>I schedule interviews, keep candidates informed and follow up with them.</p></details>
+    <details><summary>Onboarding and joining</summary><p>I manage onboarding and joining formalities for selected candidates.</p></details>
+    <details><summary>Records and trackers</summary><p>I maintain candidate databases, recruitment trackers and employee records.</p></details>
+    <details><summary>HR operations</summary><p>I support day-to-day HR operations, employee coordination and documentation.</p></details>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="row" id="tabs"></div>
+  <div class="row" id="chips"></div>
+</section>
+
+ <section id="education">
+  <h2>Education</h2>
+  <div class="box"><h3>B.Sc. Computer Science</h3><p class="muted">Sheth L.U.J. and Sir M.V. College, Andheri<br>2023–2026, CGPA 8.33</p></div><br>
+  <div class="box"><h3>Higher Secondary Certificate</h3><p class="muted">Shailendra Education Society, Dahisar<br>2022, 54.50%</p></div>
+</section>
+
+<section id="certs">
+  <h2>Certifications</h2>
+  <div class="box"><h3>Mastering Prompt Engineering</h3><p class="muted">Sheth L.U.J. and Sir M.V. College</p></div><br>
+  <div class="box"><h3>Power BI for Beginners</h3><p class="muted">Simplilearn</p></div>
+</section>
+
+<section id="languages">
+  <h2>Languages</h2>
+  <p>English, Hindi and Marathi</p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Have a role or an opportunity to discuss? Write to me at<br><a href="mailto:shwetatodgire23@gmail.com">shwetatodgire23@gmail.com</a></p>
+</section>
+</main>
+
+<script>
+const $ = id => document.getElementById(id);
+const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Profile photo: put your image link here, or upload photo.jpg next to index.html
+const PHOTO_URL = "photo.jpg";
+const picture = new Image();
+picture.onload = () => { $("photo").style.backgroundImage = `url("${PHOTO_URL}")`; $("photo").textContent = ""; };
+picture.src = PHOTO_URL;
+
+// Typing effect
+const roles = ["Talent acquisition", "HR operations", "Candidate onboarding"];
+let r = 0, c = 0, step = 1;
+(function type() {
+  const word = [...roles[r]];
+  if (calm) { $("type").textContent = roles[0]; return; }
+  c += step;
+  $("type").textContent = word.slice(0, c).join("");
+  let wait = step > 0 ? 90 : 40;
+  if (c >= word.length) { step = -1; wait = 1400; }
+  else if (c <= 0) { step = 1; r = (r + 1) % roles.length; }
+  setTimeout(type, wait);
+})();
+
+// Anime-style sparkles
+function burst(x, y, n = 10) {
+  if (calm) return;
+  for (let i = 0; i < n; i++) {
+    const s = document.createElement("span");
+    s.className = "fx";
+    s.textContent = ["✦","✧"][Math.random() * 2 | 0];
+    s.style.left = x + "px"; s.style.top = y + "px";
+    document.body.append(s);
+    const a = Math.random() * 6.28, d = 40 + Math.random() * 80;
+    s.animate([{ transform: "scale(.4)", opacity: 1 }, { transform: `translate(${Math.cos(a)*d}px,${Math.sin(a)*d}px) rotate(220deg) scale(1.3)`, opacity: 0 }], 800).onfinish = () => s.remove();
+  }
+}
+addEventListener("click", e => { if (e.clientX) burst(e.clientX, e.clientY, 7); });
+
+// Hiring journey: a worked example
+const quest = [
+  ["Sourcing", ["Note the subject, class level, experience and location needed", "Search LinkedIn, Indeed and other platforms", "Add promising profiles to the tracker"], "A list of possible candidates"],
+  ["Screening", ["Match qualifications and experience to the role", "Check location, notice period and salary expectation", "Mark each profile as shortlist, hold or reject"], "A shortlist"],
+  ["Interview", ["Agree a time and send the details", "Ask about teaching approach and classroom situations", "Record feedback soon after the call"], "Clear interview notes"],
+  ["Follow-up", ["Share the result and next steps", "Follow up on pending replies", "Update the status in the tracker"], "An informed candidate"],
+  ["Onboarding", ["Collect joining documents", "Confirm the joining date", "Create the employee record"], "A smooth first day"]
+];
+let q = 0;
+function draw() {
+  const [name, tasks, result] = quest[q];
+  $("story").innerHTML = `<h3>Step ${q + 1} of 5: ${name}</h3><ul>${tasks.map(t => `<li>${t}</li>`).join("")}</ul><p><b>Result:</b> ${result}</p>`;
+  [...$("stages").children].forEach((b, i) => { b.classList.toggle("on", i === q); b.setAttribute("aria-pressed", i === q); });
+  $("next").textContent = q === 4 ? "Start again" : "Next step";
+}
+quest.forEach(([name], i) => {
+  const b = Object.assign(document.createElement("button"), { type: "button", textContent: name });
+  b.onclick = () => { q = i; draw(); };
+  $("stages").append(b);
+});
+$("next").onclick = () => { q = (q + 1) % quest.length; draw(); };
+draw();
+
+// Skills
+const skills = {
+  "People": ["Recruitment","Sourcing","Screening","Interviewing","Onboarding","Communication","Team coordination"],
+  "Tools": ["LinkedIn","Indeed","MS Excel","Google Sheets","Power BI","AI prompting"],
+  "Strengths": ["Organised","Detail-focused","Problem solver","Adaptable","Quick learner","Time manager"]
+};
+Object.keys(skills).forEach(name => {
+  const b = document.createElement("button");
+  b.type = "button"; b.textContent = name;
+  b.onclick = () => {
+    [...$("tabs").children].forEach(t => { t.classList.toggle("on", t === b); t.setAttribute("aria-pressed", t === b); });
+    $("chips").replaceChildren(...skills[name].map(s => Object.assign(document.createElement("span"), { textContent: s })));
+  };
+  $("tabs").append(b);
+});
+$("tabs").firstChild.click();
+
+// Scroll progress line
+addEventListener("scroll", () => {
+  const max = document.documentElement.scrollHeight - innerHeight;
+  $("progress").style.transform = `scaleX(${max > 0 ? scrollY / max : 0})`;
+}, { passive: true });
+
+// The 60/40 bar animates when it comes into view
+const bar = document.querySelector(".bar");
+if (!calm && "IntersectionObserver" in window) {
+  bar.classList.add("wait");
+  new IntersectionObserver((entries, o) => {
+    if (entries[0].isIntersecting) { bar.classList.remove("wait"); o.disconnect(); }
+  }, { threshold: 1 }).observe(bar);
+}
+
+// Light / dark switch
+const root = document.documentElement;
+const isDark = () => root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+const label = () => { $("theme").textContent = isDark() ? "☀ Light" : "☾ Dark"; };
+try { const t = localStorage.getItem("theme"); if (t) root.dataset.theme = t; } catch {}
+$("theme").onclick = () => {
+  root.dataset.theme = isDark() ? "light" : "dark";
+  try { localStorage.setItem("theme", root.dataset.theme); } catch {}
+  label();
+};
+label();
+
+
+// Quiet floating symbols down both edges
+["✦","◇","❖","✧","✦","◇","❖","✧"].forEach((symbol, i) => {
+  const el = Object.assign(document.createElement("span"), { className: "deco", textContent: symbol });
+  el.setAttribute("aria-hidden", "true");
+  el.style.cssText = `${i % 2 ? "right" : "left"}:${1 + i % 3}%;top:${10 + i * 11}%;font-size:${1.2 + i % 3 * .6}rem;animation-delay:-${i}s`;
+  document.body.append(el);
+});
+</script>
+</body>
+</html>
